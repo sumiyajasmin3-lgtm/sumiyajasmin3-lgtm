@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Sumiya Jasmin 👋
 
-<!--
-**sumiyajasmin3-lgtm/sumiyajasmin3-lgtm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Software Developer | CSE Student
 
-Here are some ideas to get you started:
+I'm a Computer Science Engineering student interested in software development, Artificial Intelligence, and building practical applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 B.Tech in Computer Science and Engineering
+- 💻 Learning Python, Java, SQL, and HTML
+- 🤖 Exploring Artificial Intelligence and Machine Learning
+- 🌱 Improving my programming and problem-solving skills
+- 🎯 Aspiring to start my career in the IT industry
+
+### 🛠️ Technical Skills
+
+- **Programming:** Python, Java
+- **Database:** SQL
+- **Web Technologies:** HTML
+- **Tools:** Git, GitHub, VS Code, Streamlit
+
+### 🚀 Projects
+
+- **Medical Report Chatbot** – A Streamlit-based application for interacting with medical reports.
+- **Resume Analyzer and AI Interview Coach** – A project for resume analysis and interview preparation.
+
+### 📫 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/sumiya-jasmin-7a3994377
+- GitHub: https://github.com/sumiyajasmin3-lgtm
+
+---
+⭐ Thank you for visiting my profile!
